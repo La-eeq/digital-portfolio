@@ -1,29 +1,42 @@
 # 4. Sprint Backlog
 
-## Sprint information
+<small>**Status: Example sprint plan only.** This sprint was not started or completed. The dates, progress and outcome of an actual sprint cannot be reported.</small>
 
-- **Sprint number/name:** [Enter actual sprint or label this as a proposed sprint]
-- **Sprint dates:** [Enter actual dates or state that no sprint was run]
-- **Sprint goal:** [Enter the real goal or a proposed goal]
+## Proposed Sprint 1
 
-## Sprint tasks
+- **Project:** Student Task and Study Planner
+- **Sprint goal:** Plan the basic task-creation experience and define how a new task should be stored.
+- **Sprint duration:** Suggested duration of one week; no actual sprint dates are claimed.
+- **Sprint status:** Proposed – not run
 
-| Task ID | Task | Related backlog item | Owner | Status | Evidence |
-|---|---|---|---|---|---|
-| SB-01 | [Add task] | [PB-ID] | [Actual owner] | [Status] | [Link or none] |
-| SB-02 | [Add task] | [PB-ID] | [Actual owner] | [Status] | [Link or none] |
+## Proposed sprint tasks
 
-## Progress and blockers
+| Task ID | Task | Related backlog item | Priority | Status |
+|---|---|---|---|---|
+| SB-01 | Write the basic task-creation requirements. | PB-01 | High | Not started |
+| SB-02 | Sketch a simple task-entry form. | PB-01 | High | Not started |
+| SB-03 | Define required task fields, such as title and description. | PB-01 | High | Not started |
+| SB-04 | Define validation rules for an empty task title. | PB-01 | High | Not started |
+| SB-05 | Describe how a saved task should appear in the task list. | PB-01 | High | Not started |
 
-[Describe actual progress and blockers. If no sprint was conducted, state that and do not present this table as a completed sprint record.]
+## Proposed completion criteria
+
+The sprint could be considered successful if the task-creation requirements are documented, the form design is reviewed, the required fields are agreed, and the validation behaviour is specified. These are suggested criteria and have not been achieved or tested.
+
+## Risks and possible blockers
+
+| Risk or blocker | Possible impact | Suggested response |
+|---|---|---|
+| Requirements are unclear | The form may not meet student needs. | Confirm the requirements before development. |
+| Task data fields are incomplete | Tasks may not contain enough information. | Agree on required and optional fields. |
+| Limited development time | Planned tasks may not fit into the sprint. | Focus on the highest-priority tasks first. |
 
 ## Sprint outcome
 
-[Describe what was genuinely completed against the sprint goal, or explain that no sprint outcome can be reported.]
+No sprint was conducted for this proposed project. Therefore, there is no actual completed work, velocity, review result or sprint outcome to report.
 
-## Reflection prompts
+## Reflection
 
-- Was the sprint goal clear and achievable?
-- How were tasks selected?
-- What helped or prevented progress?
-- What would I change when planning a future sprint?
+A sprint backlog takes selected product backlog items and breaks them into work that can be completed during a sprint. A clear sprint goal helps keep the work focused. I would also check the team's capacity before committing to tasks and review progress regularly.
+
+For a future project, I would record the actual sprint dates, task owners, progress, blockers and review results rather than filling them in retrospectively.
