@@ -1,46 +1,65 @@
-# 2. User Stories and Tasks
+# 2. User Stories and Tasks — StudyFlow
 
-<small>**Status: Proposed requirements created retrospectively.** These examples describe what the proposed application could do. They are not records of features that were developed.</small>
+> **Status:** Retrospective requirements example. These stories describe proposed behaviour and do not prove that features were implemented or tested.
 
 ## Project context
 
-The Student Task and Study Planner is a proposed web application for students. Its intended purpose is to help users organise academic tasks, deadlines and progress.
+StudyFlow is a proposed student task planner for recording academic work, deadlines, priorities and progress. A user story describes a feature from the user's perspective. Acceptance criteria make the expected behaviour specific enough to review.
 
 ## Proposed user stories
 
-| ID | User story | Acceptance criteria | Priority |
+| ID | User story | Acceptance criteria | Priority | Estimate |
+|---|---|---|---|---:|
+| US-01 | As a student, I want to register an account so that I can manage my own tasks. | Required fields are validated; invalid input shows a clear message; successful registration creates an account. | High | 5 |
+| US-02 | As a registered student, I want to sign in so that I can access my task list. | Valid credentials grant access; invalid credentials are rejected; protected task data is unavailable when signed out. | High | 5 |
+| US-03 | As a student, I want to create a task so that I can record work I need to complete. | Title is required; whitespace-only title is rejected; valid task is saved to the user's list; failed save shows an error. | High | 5 |
+| US-04 | As a student, I want to set a due date so that I can plan around deadlines. | A due date can be entered and displayed; invalid dates are handled clearly; optional-date behaviour is defined. | High | 3 |
+| US-05 | As a student, I want to assign a priority so that I can identify important work. | High, Medium and Low are available; selected value is saved and displayed. | Medium | 2 |
+| US-06 | As a student, I want to update task status so that I can track progress. | Pending and Completed statuses are supported; changes persist; users cannot update another user's task. | High | 3 |
+| US-07 | As a student, I want to edit a task so that I can correct details when plans change. | Existing values appear in the form; valid edits save; validation errors are clear; only the owner can edit. | Medium | 3 |
+| US-08 | As a student, I want to delete a task so that my list stays relevant. | Confirmation is requested; cancel leaves task unchanged; confirm deletes it; only the owner can delete. | Medium | 2 |
+| US-09 | As a student, I want to view outstanding tasks so that I know what needs attention. | Personal tasks display title, due date, priority and status; empty, loading and error states are distinguishable. | High | 5 |
+| US-10 | As a student, I want to search and filter tasks so that I can find work quickly. | Search by title; filter by status or priority; clear filters; show a no-results message; results remain private. | Low | 5 |
+
+*Estimates are illustrative relative story points, not measured effort or actual team velocity.*
+
+## Task breakdown
+
+| Task ID | Story | Proposed task | Dependency |
 |---|---|---|---|
-| US-01 | As a student, I want to create a study task so that I can remember work I need to complete. | A user can enter a task title; the system validates that the title is not empty; a valid task can be saved. | High |
-| US-02 | As a student, I want to set a due date so that I can plan when work must be finished. | A task can have a due date; the date is displayed with the task; invalid or missing dates are handled clearly. | High |
-| US-03 | As a student, I want to assign a priority to a task so that I can identify important work. | A task can be marked High, Medium or Low; the selected priority is visible in the task list. | Medium |
-| US-04 | As a student, I want to update a task's status so that I can track my progress. | A task can be marked Pending or Completed; the updated status remains visible after saving. | High |
-| US-05 | As a student, I want to edit or delete a task so that I can keep my task list accurate. | A user can update task details; a delete action asks for confirmation before removing a task. | Medium |
-| US-06 | As a student, I want to view my outstanding tasks so that I can see what still needs attention. | The task list displays pending tasks and their due dates; an empty state appears when there are no pending tasks. | Medium |
+| T-01 | US-01 | Define account fields and registration validation. | None |
+| T-02 | US-01 | Design registration form and feedback states. | T-01 |
+| T-03 | US-02 | Define sign-in flow and protected routes. | T-01 |
+| T-04 | US-02 | Design sign-in form and error states. | T-03 |
+| T-05 | US-03 | Define task fields and validation rules. | Authenticated user |
+| T-06 | US-03 | Design task creation form. | T-05 |
+| T-07 | US-04 | Define due-date field and validation. | T-05 |
+| T-08 | US-05 | Define priority values and default. | T-05 |
+| T-09 | US-06 | Define task status values and transitions. | T-05 |
+| T-10 | US-07 | Design edit flow and ownership checks. | T-05 |
+| T-11 | US-08 | Design delete confirmation and ownership checks. | T-05 |
+| T-12 | US-09 | Design list, loading, empty and error states. | T-03, T-05 |
+| T-13 | US-10 | Add search and filter controls. | T-12 |
 
-## Example task breakdown
+## Example acceptance test scenarios
 
-The following tasks are proposed development steps for the stories above.
+| Test ID | Scenario | Expected result |
+|---|---|---|
+| AT-01 | Submit a task with a blank title. | Validation prevents saving and explains the issue. |
+| AT-02 | Submit a task with a valid title. | Task is saved and appears in the user's list. |
+| AT-03 | Change Pending to Completed. | Updated status is displayed and persists. |
+| AT-04 | Cancel a delete confirmation. | Task remains unchanged. |
+| AT-05 | Request another user's task. | Access is denied and private data is not returned. |
+| AT-06 | Search for a title with no match. | A no-results message is displayed. |
 
-| Task ID | Related story | Proposed task | Status |
-|---|---|---|---|
-| T-01 | US-01 | Design a form for entering a task title and description. | Not started |
-| T-02 | US-01 | Define how a valid task will be saved. | Not started |
-| T-03 | US-02 | Add a due-date field and date validation. | Not started |
-| T-04 | US-03 | Add High, Medium and Low priority options. | Not started |
-| T-05 | US-04 | Add a Pending/Completed status control. | Not started |
-| T-06 | US-05 | Design edit and delete actions, including delete confirmation. | Not started |
-| T-07 | US-06 | Design a list view for pending tasks. | Not started |
-
-## How acceptance criteria help
-
-Acceptance criteria make a user story easier to understand and check. For example, US-01 should not be considered complete simply because a form is visible. The task title should be validated and a valid task should be saved successfully. These checks are proposed; they have not been tested in a working application.
+These are proposed test cases. No pass/fail result is claimed because they have not been executed.
 
 ## Reflection
 
-I understand that user stories describe a feature from the user's point of view and explain why it is useful. Breaking a story into smaller tasks can make the work easier to estimate, assign and track.
+Writing these stories helped me understand how to describe a system from the user's point of view instead of starting with technical instructions. Acceptance criteria make each requirement more specific and provide a basis for testing. Breaking stories into tasks also makes dependencies easier to identify.
 
-I have not implemented or tested these stories. In a real project, I would confirm the requirements with users, review the acceptance criteria with the team, and update each task's status based on actual progress.
+The stories have not been confirmed with actual student users. In a real project, I would ask students about their study-planning challenges, review the stories with stakeholders and revise requirements using feedback.
 
-## Evidence
+## Evidence status
 
-No application screenshots, test results or development commits exist for these proposed stories.
+The stories, tasks and test scenarios are retrospective planning material. No user interviews, implementation results or executed test evidence are available for this project.
