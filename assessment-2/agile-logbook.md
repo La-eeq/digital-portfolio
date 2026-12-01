@@ -2,11 +2,11 @@
 
 ## Purpose of the logbook
 
-The Agile logbook provides a structured place to record project progress, decisions, challenges, feedback and lessons learned. Keeping a regular record helps make project work easier to review and supports continuous improvement.
+The Agile logbook is used to organise project notes, decisions, challenges, feedback and lessons learned. It supports reflection and helps identify areas for improvement throughout a project.
 
 ## Project focus
 
-StudyFlow is centred on helping students manage academic tasks and deadlines. The project planning work is organised around five Agile components:
+StudyFlow is a student task and study planner focused on helping students manage academic tasks and deadlines. The portfolio is organised around five Agile components:
 - Agile Team Charter.
 - User Stories and Tasks.
 - Product Backlog.
@@ -16,23 +16,23 @@ StudyFlow is centred on helping students manage academic tasks and deadlines. Th
 ## Learning reflections
 
 ### 1. Agile Team Charter
-The charter helped me understand the importance of a shared product vision, clear responsibilities and working agreements. Values such as transparency and accountability support communication and help keep project work organised.
+The charter highlights the importance of a clear product vision, responsibilities and working agreements. Values such as transparency and accountability support communication and help keep project work organised.
 
 ### 2. User Stories and Tasks
-I learned that user stories should explain what a user needs and why it is useful. Acceptance criteria make requirements clearer and provide a basis for reviewing whether a feature meets expectations.
+User stories describe what a user needs and why the feature is useful. Acceptance criteria make requirements clearer and provide a basis for reviewing expected system behaviour.
 
 ### 3. Product Backlog
-The product backlog showed me how features can be ordered according to their value. Prioritising essential functions before optional enhancements helps keep the product focused.
+The product backlog organises features according to their value and priority. Prioritising essential functions before optional enhancements helps keep the product focused.
 
 ### 4. Sprint Backlog
-The sprint backlog helped me understand how selected product backlog items are divided into smaller tasks. A clear sprint goal gives the work direction, while estimates and dependencies support planning.
+The sprint backlog breaks selected product backlog items into smaller tasks. A clear sprint goal gives the work direction, while estimates and dependencies support planning.
 
 ### 5. Agile Logbook
-I learned that a logbook should capture progress, decisions, challenges and lessons regularly. It is useful for looking back at work and identifying improvements for the next iteration.
+A logbook creates a place to capture project progress, decisions, challenges and lessons. Reviewing these notes can help identify improvements for future work.
 
 ## Project review
 
-The five Agile components are connected and support different parts of project organisation. The charter establishes the direction, user stories describe requirements, the product backlog prioritises them, the sprint backlog organises selected work, and the logbook provides a record for reflection.
+The five Agile components support different parts of project organisation. The charter establishes the direction, user stories describe requirements, the product backlog prioritises them, the sprint backlog organises selected work, and the logbook supports reflection and continuous improvement.
 
 ## Challenges and improvement areas
 
@@ -44,30 +44,32 @@ The five Agile components are connected and support different parts of project o
 | Security | Personal task data must remain private. | Include authentication and ownership checks. |
 | Usability | Students need a straightforward interface. | Keep navigation simple and consider user feedback. |
 
-## Ongoing progress log
+## Project activity log
 
-Use this table to record project activity as it takes place. Add dates, outcomes and evidence links that reflect the work actually completed.
+Use the table to organise project updates and keep important information in one place.
 
-| Date | Activity | Progress or outcome | Challenge / decision | Next action | Evidence |
-|---|---|---|---|---|---|
-| Add date | Add activity | Record actual progress | Record relevant issue or decision | Record next step | Add link |
-| Add date | Add activity | Record actual progress | Record relevant issue or decision | Record next step | Add link |
-| Add date | Add activity | Record actual progress | Record relevant issue or decision | Record next step | Add link |
+| Date | Activity | Notes / outcome | Challenge or decision | Next action |
+|---|---|---|---|---|
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
 
-## Evidence checklist
+## Evidence and supporting material
 
-| Evidence item | What it should show |
+The following items can be included in the portfolio to support the relevant project sections:
+
+| Evidence item | Supporting material |
 |---|---|
 | Project planning | Project scope, objectives and requirements. |
 | User stories | User needs and acceptance criteria. |
-| Product backlog | Priorities and changes to planned features. |
+| Product backlog | Priorities and feature breakdown. |
 | Sprint planning | Sprint goal and selected tasks. |
-| Development progress | Genuine source-code changes and relevant screenshots. |
-| Testing | Test cases and recorded outcomes. |
-| Review and reflection | Decisions, feedback and lessons for improvement. |
+| Development | Relevant source-code sections and application screenshots. |
+| Testing | Test cases and results. |
+| Review and reflection | Project notes, decisions and improvement points. |
 
 ## Overall reflection
 
-Working through the five Agile components improved my understanding of how a project can be organised from its initial vision through to planning and review. I learned that each document has a different purpose, but they work best when they remain connected. I also understand the importance of keeping the logbook updated so that decisions and learning are not lost.
+Working through the five Agile components improved my understanding of how a project can be organised from its initial vision through to planning and review. Each document has a different purpose, but they work best when they remain connected. The charter gives the project direction, user stories explain what users need, the backlog organises priorities, and the sprint plan breaks selected work into manageable tasks.
 
-For future improvements, I would keep progress records current, review priorities regularly and use feedback to guide changes to the product.
+I also learned the value of keeping project notes organised and reviewing decisions regularly. These practices make it easier to identify challenges, track important information and plan improvements.
