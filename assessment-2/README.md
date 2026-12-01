@@ -1,20 +1,26 @@
 # Project 3 – Assessment 2
 
-## Proposed project portfolio: Student Task and Study Planner
+## Student Task and Study Planner
 
-**Important status statement:** I did not carry out the project activities required during the original assessment period. The Student Task and Study Planner is a project concept selected afterwards to demonstrate how I understand the five Agile portfolio components. The documents in this folder are proposed planning examples, not proof of completed development, team activity, meetings, sprints or testing.
-
-I will not present the proposed artefacts as if they were created or used during the assessment period. I understand that this distinction may affect the evidence marks and that I should ask my lecturer whether a late or alternative project submission can be accepted.
+**Project status:** The project concept was selected retrospectively after the original assessment period. Source code for an initial full-stack implementation has now been added to the repository. The application has not yet been run or tested in the student's local environment, and this repository update does not establish that the work was completed during the assessment period.
 
 ## Project overview
 
-The proposed system is a simple web application that helps students organise study tasks and deadlines. A student would be able to create tasks, set due dates and priorities, update task progress, and view outstanding work.
+The Student Task and Study Planner is a web application concept intended to help students organise academic tasks, due dates, priorities and progress.
 
-**Proposed target users:** Students who need a straightforward way to organise academic tasks.
+## Application source
 
-**Proposed project outcome:** A basic task-planning application with task management and progress tracking.
+The application source is in [student-task-planner](../student-task-planner/README.md).
 
-**Implementation status:** Not developed. No working application, user testing, sprint or project meetings are being claimed.
+- React and Vite frontend
+- Spring Boot REST API
+- MySQL persistence through Spring Data JPA
+- Registration and login using BCrypt password hashing and JWT authentication
+- Personal task creation, listing, editing and deletion
+- Task due dates, priorities and status
+- Search and filtering in the dashboard
+
+**Verification status:** Source files have been committed, but dependency installation, database configuration, application startup, browser checks and API tests still need to be completed. Do not describe the application as tested or fully working until those checks have actually passed.
 
 ## Agile portfolio components
 
@@ -24,12 +30,8 @@ The proposed system is a simple web application that helps students organise stu
 4. [Sprint Backlog](sprint-backlog.md) – an example plan for a possible first sprint; not a sprint that took place.
 5. [Agile Logbook](agile-logbook.md) – an honest retrospective status record, not fabricated daily entries.
 
-## Reflection and evidence
+## Evidence and reflection
 
-The reflections in these documents focus on what I understand now, what was not carried out, and what I would do differently in a future project. They do not claim personal experience of completing the proposed development tasks.
+The planning documents are retrospective examples. They are not proof of team activity, sprint meetings or development during the original assessment period. Add screenshots, test results and reflections only after carrying out and recording the corresponding work.
 
-Only genuine evidence should be added. Examples include real source-code commits, screenshots of an application that was actually built, actual task-board records, and authentic meeting or testing notes. Do not create or backdate evidence.
-
-## Next step
-
-Before treating this as a replacement assessment, I should contact my lecturer and ask whether this retrospective proposal or a newly completed project can be considered for marks.
+Before treating this as a replacement assessment, ask the lecturer whether a late project or retrospective portfolio can be accepted.
