@@ -1,33 +1,39 @@
 # 5. Agile Logbook
 
-## Logbook note
+<small>**Status: Honest retrospective statement.** This is not a daily log of project activity. No project sprint, daily stand-up or team meeting took place for the proposed Student Task and Study Planner during the assessment period.</small>
 
-A logbook should record real project activity. Do not create backdated stand-up notes, meeting minutes or progress entries for events that did not happen. If keeping a retrospective record, identify it as retrospective and use accurate dates where known.
+## Project activity record
 
-## Activity record
+| Activity | What can be reported honestly |
+|---|---|
+| Project selection | The Student Task and Study Planner was selected as a proposed project concept after the original assessment period. |
+| Team charter | No charter was discussed or agreed by an actual project team. A proposed charter is included separately as a planning example. |
+| User stories and tasks | Illustrative stories and task breakdowns were drafted retrospectively. They were not used to guide actual development. |
+| Product backlog | A proposed prioritised backlog was drafted retrospectively. It was not maintained during an active project. |
+| Sprint planning | An example first sprint was outlined. The sprint did not take place. |
+| Development and testing | No application was developed or tested for this proposed project. |
+| Stand-ups and meetings | No project stand-ups or team meetings are being claimed. |
 
-| Date | Activity or event that actually happened | Progress / decision | Blocker or learning | Evidence |
-|---|---|---|---|---|
-| [Actual date] | [Describe what happened] | [Describe outcome] | [Describe blocker or learning] | [Link or none] |
-
-## Retrospective summary
+## Retrospective reflection
 
 ### What went well?
 
-[Describe genuine positive experiences or work completed.]
+I have now identified a project idea that is small enough to explain and divide into manageable features. Creating the proposed Agile documents has helped me understand how a project can be organised before development begins.
 
 ### What did not go as planned?
 
-[Describe honestly what was delayed, missed or not completed.]
+I did not carry out the project activities required during the original assessment period. As a result, I do not have genuine project evidence such as completed tasks, sprint records, meeting notes, source-code commits or test results for this project.
 
 ### What did I learn?
 
-[Explain what you learned about planning, communication, teamwork, task tracking or your technical role.]
+I understand more clearly that Agile planning documents have different purposes. A team charter sets out how people intend to work together. User stories describe needs from the user's perspective. The product backlog organises and prioritises product work. The sprint backlog selects work for a sprint. The logbook records what actually happens during the project.
+
+I also understand that planning documents cannot replace evidence of completed work.
 
 ### What would I do differently?
 
-[Describe practical changes you would make on a future project.]
+For a future assessment, I would choose a project early, confirm the requirements, break the work into user stories, prioritise the backlog and plan a realistic first sprint. I would keep a regular record of genuine progress, decisions and blockers, and save evidence as I work.
 
-## Supporting evidence
+## Evidence
 
-[Add only genuine records, screenshots, commits or documents. If there is no supporting evidence for an activity, say so.]
+There is no actual project activity evidence to attach for this proposed project. The planning documents in this folder are retrospective examples only. I will add evidence only if I complete genuine project work and my lecturer confirms that it can be accepted.
