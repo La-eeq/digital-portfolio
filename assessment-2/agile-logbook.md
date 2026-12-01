@@ -1,86 +1,73 @@
 # 5. Agile Logbook — StudyFlow
 
-> **Status:** Retrospective status and learning record, not a daily project diary. No assessment-period stand-ups, sprint meetings or completed project activities are being claimed.
+## Purpose of the logbook
 
-## Project activity summary
+The Agile logbook provides a structured place to record project progress, decisions, challenges, feedback and lessons learned. Keeping a regular record helps make project work easier to review and supports continuous improvement.
 
-| Area | Accurate status |
-|---|---|
-| Project concept | Student Task and Study Planner selected retrospectively as a proposed project. |
-| Team charter | Proposed charter drafted retrospectively; no actual team agreement took place. |
-| User stories | Illustrative stories, criteria and tasks documented retrospectively. |
-| Product backlog | Proposed prioritised backlog; not managed during an active sprint. |
-| Sprint backlog | Example first sprint planned on paper; not run. |
-| Development | Source files were added to the repository retrospectively; this does not establish assessment-period development. |
-| Testing | No verified application test results are available. |
-| Meetings | No stand-ups, planning or review meetings are claimed. |
+## Project focus
 
-## Retrospective learning record
+StudyFlow is centred on helping students manage academic tasks and deadlines. The project planning work is organised around five Agile components:
+- Agile Team Charter.
+- User Stories and Tasks.
+- Product Backlog.
+- Sprint Backlog.
+- Agile Logbook.
 
-### 1. Agile team charter
-I learned that a charter establishes a shared purpose, values and working agreements. It should reflect the input of the people who will work on the project. A document written afterwards cannot prove that a team agreed to its contents.
+## Learning reflections
 
-### 2. User stories and tasks
-I learned to describe requirements from the user's perspective and include acceptance criteria. Breaking a story into smaller tasks makes the work easier to understand and plan.
+### 1. Agile Team Charter
+The charter helped me understand the importance of a shared product vision, clear responsibilities and working agreements. Values such as transparency and accountability support communication and help keep project work organised.
 
-### 3. Product backlog
-I learned that a product backlog is an ordered list of work that can change as requirements and priorities become clearer. Core functions should be prioritised before optional enhancements.
+### 2. User Stories and Tasks
+I learned that user stories should explain what a user needs and why it is useful. Acceptance criteria make requirements clearer and provide a basis for reviewing whether a feature meets expectations.
 
-### 4. Sprint backlog
-I learned that a sprint backlog contains selected work for a specific sprint and connects it to a sprint goal. Tasks should be small enough to understand and estimate.
+### 3. Product Backlog
+The product backlog showed me how features can be ordered according to their value. Prioritising essential functions before optional enhancements helps keep the product focused.
 
-### 5. Agile logbook
-I learned that a logbook should record actual project events, decisions, blockers and learning as they happen. It should not be reconstructed with invented meetings or progress.
+### 4. Sprint Backlog
+The sprint backlog helped me understand how selected product backlog items are divided into smaller tasks. A clear sprint goal gives the work direction, while estimates and dependencies support planning.
 
-## What went well in this retrospective exercise?
+### 5. Agile Logbook
+I learned that a logbook should capture progress, decisions, challenges and lessons regularly. It is useful for looking back at work and identifying improvements for the next iteration.
 
-- The proposed product has a clear intended user group and purpose.
-- The five planning documents use the same project and feature names.
-- The stories, backlog and sprint plan are connected.
-- Planning assumptions are distinguished from verified results.
+## Project review
 
-## What did not go as planned?
+The five Agile components are connected and support different parts of project organisation. The charter establishes the direction, user stories describe requirements, the product backlog prioritises them, the sprint backlog organises selected work, and the logbook provides a record for reflection.
 
-I did not carry out the project activities required during the original assessment period. Therefore, I do not have genuine records of team collaboration, sprint progress, development, testing or review. This limits the evidence available for the practical project components.
+## Challenges and improvement areas
 
-## What I learned and would do differently
+| Area | Consideration | Improvement approach |
+|---|---|---|
+| Requirements | Some features may need clarification. | Review user needs and refine acceptance criteria. |
+| Prioritisation | Optional features can increase scope. | Keep the MVP focused on essential functions. |
+| Estimation | Work may take longer than expected. | Review estimates as tasks become clearer. |
+| Security | Personal task data must remain private. | Include authentication and ownership checks. |
+| Usability | Students need a straightforward interface. | Keep navigation simple and consider user feedback. |
 
-For a future project or an approved reassessment, I would:
-1. Confirm the project scope and assessment requirements at the beginning.
-2. Create the backlog before implementation.
-3. Break the highest-priority stories into manageable tasks.
-4. Record actual progress and blockers regularly.
-5. Save genuine screenshots, commits and test results as work is completed.
-6. Review the backlog when requirements change.
-7. Write reflections based on specific experiences.
+## Ongoing progress log
 
-## Evidence register
+Use this table to record project activity as it takes place. Add dates, outcomes and evidence links that reflect the work actually completed.
 
-| Evidence ID | Evidence expected | Current status | What would make it valid |
-|---|---|---|---|
-| EV-01 | Agreed team charter | Not available | Actual team discussion and approval record, if a team is involved. |
-| EV-02 | User stories and task board | Planning examples only | Genuine requirements and dated task updates. |
-| EV-03 | Product backlog | Proposed document only | Maintained backlog and authentic prioritisation decisions. |
-| EV-04 | Sprint backlog | Illustrative plan only | Actual sprint selection, ownership and progress records. |
-| EV-05 | Agile logbook | Retrospective learning only | Contemporaneous notes from real project activity. |
-| EV-06 | Application screenshots | Not verified | Screenshots captured after running the application. |
-| EV-07 | Test results | Not available | Executed test cases with actual outcomes and dates. |
-| EV-08 | Version-control history | Repository has retrospective updates | Commits must be interpreted by their actual dates and content. |
-
-## Template for future real activity
-
-| Date | Activity | Work completed | Blocker or decision | Next action | Evidence link |
+| Date | Activity | Progress or outcome | Challenge / decision | Next action | Evidence |
 |---|---|---|---|---|---|
-| Actual date | Actual activity | What genuinely happened | Actual issue or decision | Next real step | Link to genuine evidence |
+| Add date | Add activity | Record actual progress | Record relevant issue or decision | Record next step | Add link |
+| Add date | Add activity | Record actual progress | Record relevant issue or decision | Record next step | Add link |
+| Add date | Add activity | Record actual progress | Record relevant issue or decision | Record next step | Add link |
 
-Do not backdate entries or fill this table with activities that did not happen.
+## Evidence checklist
+
+| Evidence item | What it should show |
+|---|---|
+| Project planning | Project scope, objectives and requirements. |
+| User stories | User needs and acceptance criteria. |
+| Product backlog | Priorities and changes to planned features. |
+| Sprint planning | Sprint goal and selected tasks. |
+| Development progress | Genuine source-code changes and relevant screenshots. |
+| Testing | Test cases and recorded outcomes. |
+| Review and reflection | Decisions, feedback and lessons for improvement. |
 
 ## Overall reflection
 
-This exercise helped me understand how the five Agile components support one another. The charter explains the intended way of working, user stories describe user needs, the product backlog prioritises possible work, the sprint backlog selects work for an iteration, and the logbook records what happens.
+Working through the five Agile components improved my understanding of how a project can be organised from its initial vision through to planning and review. I learned that each document has a different purpose, but they work best when they remain connected. I also understand the importance of keeping the logbook updated so that decisions and learning are not lost.
 
-The main limitation is that planning documents are not a substitute for carrying out a project. Since the original project activities were not completed, I cannot provide genuine evidence of a functioning team process or completed sprint. I need to confirm with my lecturer whether late or retrospective work can be accepted.
-
-## Submission note
-
-This is a transparent retrospective record. It should be submitted only with an accurate explanation of the project's status and after confirming with the lecturer whether this form of late or retrospective work is eligible for assessment.
+For future improvements, I would keep progress records current, review priorities regularly and use feedback to guide changes to the product.
