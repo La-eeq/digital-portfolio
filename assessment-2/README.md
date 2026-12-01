@@ -1,23 +1,35 @@
 # Project 3 – Assessment 2
 
-## Assessment portfolio
+## Proposed project portfolio: Student Task and Study Planner
 
-This section is organised around the five components in the Assessment 2 brief:
+**Important status statement:** I did not carry out the project activities required during the original assessment period. The Student Task and Study Planner is a project concept selected afterwards to demonstrate how I understand the five Agile portfolio components. The documents in this folder are proposed planning examples, not proof of completed development, team activity, meetings, sprints or testing.
 
-1. [Agile Team Charter](agile-team-charter.md)
-2. [User Stories and Tasks](user-stories-and-tasks.md)
-3. [Product Backlog](product-backlog.md)
-4. [Sprint Backlog](sprint-backlog.md)
-5. [Agile Logbook](agile-logbook.md)
+I will not present the proposed artefacts as if they were created or used during the assessment period. I understand that this distinction may affect the evidence marks and that I should ask my lecturer whether a late or alternative project submission can be accepted.
 
-## Project identification
+## Project overview
 
-- **Project title:** To be confirmed against the project assigned for this assessment.
-- **Student role:** To be confirmed against the lecturer's instructions.
-- **Project period:** To be completed from the actual assessment/project information.
+The proposed system is a simple web application that helps students organise study tasks and deadlines. A student would be able to create tasks, set due dates and priorities, update task progress, and view outstanding work.
 
-## Evidence and accuracy note
+**Proposed target users:** Students who need a straightforward way to organise academic tasks.
 
-This portfolio must distinguish between work that was actually completed, work that was planned, and work that was not carried out. A proposed artefact is not proof that an activity took place. Add screenshots, repository links, diagrams, task records or other evidence only when they genuinely exist and relate to the assigned project.
+**Proposed project outcome:** A basic task-planning application with task management and progress tracking.
 
-Reflections should describe the student's own experience in their own words. Replace the prompts in each section with accurate details before submission.
+**Implementation status:** Not developed. No working application, user testing, sprint or project meetings are being claimed.
+
+## Agile portfolio components
+
+1. [Agile Team Charter](agile-team-charter.md) – proposed purpose, values and working agreements.
+2. [User Stories and Tasks](user-stories-and-tasks.md) – illustrative requirements and development tasks.
+3. [Product Backlog](product-backlog.md) – proposed prioritised features.
+4. [Sprint Backlog](sprint-backlog.md) – an example plan for a possible first sprint; not a sprint that took place.
+5. [Agile Logbook](agile-logbook.md) – an honest retrospective status record, not fabricated daily entries.
+
+## Reflection and evidence
+
+The reflections in these documents focus on what I understand now, what was not carried out, and what I would do differently in a future project. They do not claim personal experience of completing the proposed development tasks.
+
+Only genuine evidence should be added. Examples include real source-code commits, screenshots of an application that was actually built, actual task-board records, and authentic meeting or testing notes. Do not create or backdate evidence.
+
+## Next step
+
+Before treating this as a replacement assessment, I should contact my lecturer and ask whether this retrospective proposal or a newly completed project can be considered for marks.
